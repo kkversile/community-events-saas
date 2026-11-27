@@ -4,6 +4,8 @@ A production-shaped community management SaaS MVP for apartment and residential-
 
 The product turns common community-management tasks into structured workflows: resident onboarding, events, slot capacity, waitlists, contributions, payment verification, expenses, announcements, dashboards and reporting.
 
+For more on building products with role-based access and operational workflows, see [DHISOFT’s SaaS product engineering services](https://dhisoft.in/services/saas-product-engineering).
+
 **Live frontend:** https://community-events-saas-community-eve.vercel.app
 
 ## Product problem
